@@ -18,7 +18,7 @@
     { title: "La belle face, le blond te CHEC.", text: "بلاصة تبدل الجو فيها الجو وترتاح من جو القراية؛ كون\nتصيب متخرج منها، الدالة تاعنا أخرج خلينا ندخل" },
     { title: "Salle des jeux", text: "Espace Faji Fih 3la Rohk Mn Stress Ta3 9raya." },
     { title: "Riad", text: "بلاصة تلمنا في la pose مفتوحة 24/7 يدير Retard\nونشارجو énergie تاعنا عندو." },
-    { title: "Affichage doc", text: "ما بين جوهرة INPS ومتجر المعلومات، راح تصيبني\nقدامك؛ ne cherche pas loin" },
+    { title: "Affichage doc", text: "ما بين جوهرة INPS ومنجم المعلومات، راح تصيبني\nقدامك؛ ne cherche pas loin" },
     { title: "Espace ouvert", text: "Les murs sont transparents, mais le lieu reste à découvrir." },
     { title: "Hsison", text: "محبوب الجماهير، دخلو بال VISA سربي لروحك الدار دارك" },
     { title: "Foyer", text: "رجلك معندكش وين تحطها وقت la pose\nIci café et restaurant" },
@@ -42,7 +42,7 @@
       { id: "esgen", name: "ESGEN", full: "" },
       { id: "esc", name: "ESC", full: "" },
       { id: "inps", name: "INPS", full: "" },
-      { id: "echec", name: "Echec", full: "" }
+      { id: "ehec", name: "Ehec", full: "" }
     ],
 
     /* ---- HINTS: school + state + icon (texts are per language below) ----
