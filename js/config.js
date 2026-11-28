@@ -5,12 +5,6 @@
    - Use the typographic apostrophe ’ in French text.
    ========================================================================== */
 (function () {
-  var pad = function (n) { return String(n).padStart(2, "0"); };
-  /* Generates the 10 placeholder hints. Replace `hints:` below with an explicit list of 10 {title, text} to write real ones. */
-  var mk = function (title, text) {
-    return Array.from({ length: 10 }, function (_, i) { return { title: title.replace("{n}", pad(i + 1)), text: text }; });
-  };
-
   /* ---- THE 10 HINTS (title + text). Same list used for FR / EN / AR. Order = envelope 01 to 10. ---- */
   var HINTS = [
     { title: "Audit", text: "بلاصة يديروا فيها des événements، معندك وين تروح\nالباب مقفول" },
@@ -31,25 +25,24 @@
     /* ---- EVENT DATE (placeholder: change me) ---- */
     event: {
       start: "2026-12-01T08:30:00+01:00",    // countdown target
-      end: "2026-12-01T17:30:00+01:00"     // after this the "ended" state shows
+      end: "2026-12-01T17:30:00+01:00"       // after this the "ended" state shows
     },
 
     /* ---- SCHOOLS of the pole, in display order ----
-       id   : referenced by each hint below
+       id   : referenced by each hint below (must match EXACTLY)
        name : big heading in the Suivi panel
        full : small line under the name (edit or set "" to hide) */
     schools: [
       { id: "esgen", name: "ESGEN", full: "" },
       { id: "esc", name: "ESC", full: "" },
       { id: "inps", name: "INPS", full: "" },
-      { id: "ehec", name: "Ehec", full: "" }
+      { id: "ehec", name: "EHEC", full: "" }
     ],
 
     /* ---- HINTS: school + state + icon (texts are per language below) ----
-       The ORDER of this list = envelope numbers 01 to 10, and must match the order of the
-       `hints:` text lists in every language below.
-       Keep each school's hints together: ENSSEA 3, EHEC 3, ESGEN 2, ESC 2.
-       school: "enssea" | "ehec" | "esgen" | "esc"
+       The ORDER of this list = envelope numbers 01 to 10, and matches the order of HINTS above.
+       Keep each school's hints together: ESGEN 2, ESC 2, INPS 3, EHEC 3.
+       school: "esgen" | "esc" | "inps" | "ehec"   (same ids as in `schools`)
        unlocked: true        -> open from the start
        unlockAt: "ISO date"  -> opens automatically at that time
        icon: landmark | building | coffee | book | tree | compass | map | key | eye | flag */
@@ -64,9 +57,9 @@
       { school: "inps", icon: "book", unlocked: true },
       { school: "inps", icon: "tree", unlocked: true },
 
-      { school: "echec", icon: "landmark", unlocked: true },
-      { school: "echec", icon: "coffee", unlocked: true },
-      { school: "echec", icon: "flag", unlocked: true }
+      { school: "ehec", icon: "landmark", unlocked: true },
+      { school: "ehec", icon: "coffee", unlocked: true },
+      { school: "ehec", icon: "flag", unlocked: true }
     ],
 
     /* ---- TEXTS PER LANGUAGE ---- */
